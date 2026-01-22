@@ -10,20 +10,17 @@ public class Program {
 		set.add("Fabio");
 		set.add("Bruno");
 		set.add("Hugo");
+		set.add("Hugo");
+		set.add("Hugo");
+		set.add("Jonas");
+		set.add("Jonas");
 
-
-
-		System.out.println(set.contains("Vini"));
+		Integer i = 0;
 		
-		for(String num : set) {
-			System.out.println(num);
+		for(String str : set) {
+			System.out.println(str);
+			i += 1;
 		}
-		//saida:
-		//
-		//false
-		//Fabio
-		//Bruno
-		//Hugo
-		//
+		System.out.println(i);
 	}
 }
